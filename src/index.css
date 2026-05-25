@@ -58,7 +58,7 @@ body {
 
 .portfolio
  { 
-  margin-top: 20%;
+  /* margin-top: 20%; */
 }
 
 /* .experience { */
@@ -87,10 +87,9 @@ body {
     /* height: 100%; */
   }
 
-  .about,
   .portfolio,
   .experience {
-    margin-top: 4%;
+    /* margin-top: 4%; */
   }
 
   .home img {

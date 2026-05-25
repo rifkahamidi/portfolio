@@ -28,7 +28,7 @@ const Portfolio = () => {
 
   return (
     <div
-      name="portfolio"
+      name=""
       className="text-white portfolio"
     >
       <div className="max-w-screen-lg p-4 mx-auto flex flex-col justify-center h-full w-full">
